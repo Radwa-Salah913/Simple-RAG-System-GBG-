@@ -1,0 +1,7 @@
+langchain==1.2.10
+langchain-community==0.4.1
+langchain-google-genai==4.2.1
+sentence-transformers==5.2.3
+langchain-chroma==1.1.0
+streamlit==1.54.0
+langchain-huggingface==1.2.0
